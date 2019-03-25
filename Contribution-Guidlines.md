@@ -1,6 +1,3 @@
-Contributions
-=============
-
 Contributions to our BrassLands modules are highly appreciated!
 
 
